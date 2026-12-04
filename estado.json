@@ -7,6 +7,8 @@
   },
   "reloj": {
     "errores": 1,
-    "previa": 1796419126
+    "previa": 1796419126,
+    "resultado": "publicado-buffer",
+    "listo": true
   }
 }
