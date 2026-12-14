@@ -108,3 +108,4 @@
 2026-12-12T22:03:11.738Z ✅ Publicado (vía Buffer): Reloj del día: Citizen Mechanical NH8350-59L
 2026-12-13T15:03:12.111Z ✅ Publicado (vía Buffer): Educativo #56: Cristal plano, abombado y antirreflejo
 2026-12-13T22:03:15.215Z ✅ Publicado (vía Buffer): Reloj del día: Citizen Classic Quartz BI5052-59E
+2026-12-14T15:03:23.121Z ✅ Publicado (vía Buffer): Educativo #57: Pulido vs cepillado
