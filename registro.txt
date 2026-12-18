@@ -117,3 +117,4 @@
 2026-12-17T15:03:22.025Z ✅ Publicado (vía Buffer): Educativo #60: Cómo empezar una colección de relojes
 2026-12-17T22:03:38.493Z ✅ Publicado (vía Buffer): Reloj del día: Citizen Quartz Chronograph AN8190-51A
 2026-12-18T14:03:06.236Z 📚 Se terminaron los educativos programados. Pedile a Claude que arme más.
+2026-12-18T15:03:21.279Z ✅ Publicado (vía Buffer): Educativo #61: ¿Qué es un reloj "esqueleto"?
