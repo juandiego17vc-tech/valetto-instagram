@@ -284,10 +284,11 @@ const leerJSON = (f, def) => (existsSync(f) ? JSON.parse(readFileSync(f, "utf8")
 const guardarJSON = (f, v) => writeFileSync(f, JSON.stringify(v, null, 2) + "\n");
 
 function planEducativo() {
-  const posts = [
-    ...leerJSON("contenido/educativo.json", []),
-    ...leerJSON("contenido/educativo-2.json", []),
-  ].sort((a, b) => a.n - b.n);
+  // Lee todos los lotes: educativo.json, educativo-2.json, educativo-3.json, ...
+  const posts = readdirSync("contenido")
+    .filter((f) => /^educativo.*\.json$/.test(f))
+    .flatMap((f) => leerJSON(`contenido/${f}`, []))
+    .sort((a, b) => a.n - b.n);
   const hechos = leerJSON(HIST_EDU, []);
   const post = posts.find((p) => !hechos.includes(p.n));
   if (!post) return null;

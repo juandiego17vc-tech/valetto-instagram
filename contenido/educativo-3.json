@@ -1,0 +1,362 @@
+[
+  {
+    "n": 61,
+    "foto": "skeleton watch mechanism",
+    "gancho": "¿Qué es un reloj \"esqueleto\"?",
+    "sub": "El que te deja ver todo por dentro.",
+    "slides": [
+      ["Sin esfera tapada", "En un reloj esqueleto se calan la esfera y partes de la máquina para que se vean los engranajes funcionando."],
+      ["Puro mecanismo", "Casi siempre es automático o de cuerda manual: el chiste es ver el movimiento en acción."],
+      ["Para quién es", "Para el que quiere un reloj que llame la atención y disfruta mirarlo. Ojo: la hora se lee un poco menos fácil."]
+    ],
+    "caption": "Un reloj que no esconde nada. ¿Te gusta el estilo esqueleto o preferís esfera clásica? ⚙️"
+  },
+  {
+    "n": 62,
+    "foto": "hand winding watch crown",
+    "gancho": "Cuerda manual: el reloj que te pide un ritual",
+    "sub": "Ni pila ni rotor.",
+    "slides": [
+      ["Cómo funciona", "No tiene pila ni se carga con el movimiento del brazo: le das cuerda girando la corona y listo."],
+      ["Cada cuánto", "Según el modelo, aguanta entre 1 y 3 días. Lo ideal es darle cuerda todas las mañanas, siempre a la misma hora."],
+      ["Cómo hacerlo bien", "Girá la corona hacia adelante hasta sentir resistencia y pará ahí. Nunca la fuerces."]
+    ],
+    "caption": "Darle cuerda al reloj a la mañana: un ritual de 10 segundos que engancha ⏱️"
+  },
+  {
+    "n": 63,
+    "foto": "luxury watch dial close up",
+    "gancho": "¿Qué significa \"Swiss Made\" en la esfera?",
+    "sub": "Mucho más que una frase.",
+    "slides": [
+      ["Una regla, no un adorno", "Para usarlo, el movimiento tiene que ser suizo, se tiene que encastrar y controlar en Suiza y buena parte del valor tiene que ser suizo."],
+      ["Dónde lo ves", "Abajo de todo en la esfera, cerca de las 6. A veces solo dice \"Swiss\"."],
+      ["¿Es mejor?", "Es un sello de origen, no de calidad garantizada. Hay relojes japoneses y de otros países igual de buenos."]
+    ],
+    "caption": "Lo importante no es solo dónde se hizo, sino cómo está hecho 🔍"
+  },
+  {
+    "n": 64,
+    "foto": "chronograph watch pushers",
+    "gancho": "Cómo usar el cronógrafo de tu reloj",
+    "sub": "Paso a paso, sin romper nada.",
+    "slides": [
+      ["Arrancar y frenar", "El pulsador de arriba (a las 2) arranca y detiene el cronómetro. Lo podés frenar y volver a arrancar las veces que quieras."],
+      ["Volver a cero", "El de abajo (a las 4) pone todo en cero. Usalo solo con el cronómetro frenado."],
+      ["Leer el tiempo", "La aguja grande marca los segundos y las subesferas suman los minutos y las horas."]
+    ],
+    "caption": "Si tu reloj tiene esos dos botones al costado, ahora ya sabés usarlos ⏱️"
+  },
+  {
+    "n": 65,
+    "foto": "diver watch underwater",
+    "gancho": "Qué hace que un reloj sea de buceo de verdad",
+    "sub": "No alcanza con que sea resistente al agua.",
+    "slides": [
+      ["Resistencia real", "Un diver serio arranca en 200 metros de resistencia al agua y tiene la corona a rosca."],
+      ["Bisel unidireccional", "Sirve para medir el tiempo bajo el agua. Gira para un solo lado por seguridad."],
+      ["Visible en la oscuridad", "Agujas e índices grandes y luminosos, para leer la hora sin luz."]
+    ],
+    "caption": "Aunque no bucees, un diver es de los relojes más versátiles que hay 🌊"
+  },
+  {
+    "n": 66,
+    "foto": "rugged watch outdoor adventure",
+    "gancho": "¿Qué es un \"tool watch\"?",
+    "sub": "El reloj pensado para trabajar.",
+    "slides": [
+      ["Herramienta primero", "Son relojes diseñados para una tarea: bucear, volar, medir tiempos o aguantar condiciones duras."],
+      ["Cómo reconocerlo", "Lectura clara, materiales resistentes y funciones útiles. Nada está de adorno."],
+      ["Por qué gustan", "Porque son prácticos y aguantan todo. Por eso hoy se usan también para el día a día."]
+    ],
+    "caption": "Diver, piloto, field: todos son tool watches. ¿Cuál es el tuyo? 🛠️"
+  },
+  {
+    "n": 67,
+    "foto": "watch dial colors collection",
+    "gancho": "Los colores de esfera que nunca fallan",
+    "sub": "Si dudás, empezá por acá.",
+    "slides": [
+      ["Negro", "El más versátil: va con todo, de jean a traje. Ideal como primer reloj."],
+      ["Blanco o plateado", "Clásico y elegante. Se lee muy fácil y queda muy bien con ropa formal."],
+      ["Azul", "El comodín con personalidad: sobrio pero distinto. Combina perfecto con acero."]
+    ],
+    "caption": "Negro, blanco o azul: ¿con cuál te quedás? 👇"
+  },
+  {
+    "n": 68,
+    "foto": "watch transparent case back movement",
+    "gancho": "¿Por qué algunos relojes tienen el fondo transparente?",
+    "sub": "Una ventana al motor.",
+    "slides": [
+      ["Fondo de exhibición", "Es una tapa trasera con cristal para que veas la máquina funcionando."],
+      ["Solo en mecánicos", "Se usa en automáticos y de cuerda manual. En un cuarzo no hay mucho para mostrar."],
+      ["¿Pierde resistencia?", "No necesariamente: un buen fondo transparente sigue siendo hermético. Fijate la resistencia al agua en la ficha."]
+    ],
+    "caption": "Dar vuelta el reloj y ver el rotor girando no tiene precio ⚙️"
+  },
+  {
+    "n": 69,
+    "foto": "radio tower signal sky",
+    "gancho": "El reloj que se pone en hora solo",
+    "sub": "Así funciona el radiocontrolado.",
+    "slides": [
+      ["Señal de radio", "Recibe una señal de relojes atómicos y se corrige solo, generalmente de noche."],
+      ["Precisión total", "No atrasa ni adelanta: siempre tiene la hora exacta."],
+      ["Un detalle", "Necesita estar cerca de una antena emisora. Por eso funciona mejor en algunos países que en otros."]
+    ],
+    "caption": "La tecnología también es relojería. ¿Sabías que existían? 📡"
+  },
+  {
+    "n": 70,
+    "foto": "watch bezel close up",
+    "gancho": "El bisel: mucho más que un aro",
+    "sub": "Los 4 tipos más comunes.",
+    "slides": [
+      ["Liso o estriado", "Puramente estético. Le da al reloj un look más sobrio o más elegante."],
+      ["De buceo", "Gira para un solo lado y marca 60 minutos. Sirve para medir cualquier tiempo."],
+      ["Taquímetro y GMT", "El taquímetro mide velocidad; el de 24 horas sirve para seguir un segundo huso horario."]
+    ],
+    "caption": "Mirá el bisel de tu reloj: ¿cuál de estos tiene? 🔄"
+  },
+  {
+    "n": 71,
+    "foto": "watch strap change tools",
+    "gancho": "Cómo cambiar la malla de tu reloj",
+    "sub": "Un reloj, mil looks.",
+    "slides": [
+      ["El pasador", "La malla se sostiene con un pasador con resorte. Se empuja con una herramienta chica y sale."],
+      ["Cambio rápido", "Muchas mallas tienen una palanquita y se cambian en segundos, sin herramientas."],
+      ["Cuidado", "Hacelo sobre una superficie blanda para no rayar la caja ni perder el pasador."]
+    ],
+    "caption": "Cambiar la malla es la forma más barata de tener un reloj nuevo 🔧"
+  },
+  {
+    "n": 72,
+    "foto": "leather watch strap detail",
+    "gancho": "La medida que necesitás para comprar otra malla",
+    "sub": "Se llama ancho entre asas.",
+    "slides": [
+      ["Qué es", "Es el espacio entre las dos asas de la caja, donde va la malla. Se mide en milímetros."],
+      ["Medidas comunes", "Las más usadas son 18, 20 y 22 mm. Cada reloj tiene la suya."],
+      ["Dónde verla", "En la ficha técnica, grabada en la malla o medida con una regla. Si no coincide, no entra."]
+    ],
+    "caption": "Guardate este dato antes de comprar una malla nueva 📏"
+  },
+  {
+    "n": 73,
+    "foto": "setting time on wristwatch",
+    "gancho": "Cómo poner en hora un automático sin dañarlo",
+    "sub": "El orden importa.",
+    "slides": [
+      ["Primero, carga", "Si estaba parado, dale unas 20 vueltas de corona o movelo un poco para que arranque."],
+      ["Después, la hora", "Sacá la corona a la última posición y mové las agujas siempre hacia adelante."],
+      ["Ojo con la fecha", "Si tenés que cambiarla, hacelo fuera de la franja de 21 a 3 hs."]
+    ],
+    "caption": "Tres pasos y tu automático queda perfecto ⚙️"
+  },
+  {
+    "n": 74,
+    "foto": "minimalist watch wrist lifestyle",
+    "gancho": "¿Reloj simple o con muchas funciones?",
+    "sub": "Depende de cómo vivís.",
+    "slides": [
+      ["Tres agujas", "Hora, minutos y segundos. Limpio, fácil de leer y elegante. Nunca pasa de moda."],
+      ["Con funciones", "Cronógrafo, GMT, día-fecha. Más útil y más deportivo, pero más cargado a la vista."],
+      ["Cómo elegir", "Preguntate qué vas a usar de verdad. Si no lo sabés, la simpleza casi nunca falla."]
+    ],
+    "caption": "¿Sos de lo simple o de las funciones? 👇"
+  },
+  {
+    "n": 75,
+    "foto": "water drops glass macro",
+    "gancho": "Se te empañó el reloj por dentro: qué hacer",
+    "sub": "No lo ignores.",
+    "slides": [
+      ["Qué significa", "Entró humedad. Puede ser por la corona abierta, un burlete gastado o un golpe de temperatura."],
+      ["Qué no hacer", "No lo pongas en el horno ni en arroz, y no lo sigas usando en el agua."],
+      ["Qué sí hacer", "Llevalo a revisar cuanto antes. La humedad adentro oxida la máquina con el tiempo."]
+    ],
+    "caption": "Si ves gotitas adentro del cristal, actuá rápido 💧"
+  },
+  {
+    "n": 76,
+    "foto": "black watch steel case detail",
+    "gancho": "¿Qué es el PVD de los relojes negros?",
+    "sub": "El secreto del acabado.",
+    "slides": [
+      ["Una capa finísima", "PVD es un recubrimiento que se le aplica al acero para darle color: negro, dorado, gris o bronce."],
+      ["Muy resistente", "Es mucho más duro que una pintura y aguanta bien el uso diario."],
+      ["Un cuidado", "Con un golpe fuerte se puede marcar y se ve el acero de abajo. Evitá los roces con superficies duras."]
+    ],
+    "caption": "Ese negro mate que tanto gusta tiene nombre: PVD 🖤"
+  },
+  {
+    "n": 77,
+    "foto": "gold watch elegant",
+    "gancho": "Oro, enchapado o PVD dorado: no es lo mismo",
+    "sub": "Los tres brillan igual en la foto.",
+    "slides": [
+      ["Oro macizo", "Toda la pieza es de oro. Es el más caro y el más pesado."],
+      ["Enchapado", "Una capa de oro sobre otro metal. Lindo, pero con el uso se puede gastar."],
+      ["PVD dorado", "Un recubrimiento duro sobre acero. Más resistente que el enchapado y mucho más accesible."]
+    ],
+    "caption": "Antes de comprar un reloj dorado, preguntá cómo está hecho ✨"
+  },
+  {
+    "n": 78,
+    "foto": "three watches flat lay",
+    "gancho": "La colección perfecta de 3 relojes",
+    "sub": "Uno para cada momento.",
+    "slides": [
+      ["El de todos los días", "Acero, resistente al agua y fácil de combinar. El que te ponés sin pensar."],
+      ["El de vestir", "Fino, simple y con malla de cuero. Para eventos, reuniones y salidas."],
+      ["El deportivo", "Diver, cronógrafo o digital. Para el finde, el viaje o el gimnasio."]
+    ],
+    "caption": "¿Cuál de los tres te falta? 👇"
+  },
+  {
+    "n": 79,
+    "foto": "man wearing watch casual",
+    "gancho": "Qué tiene que tener un reloj para usar todos los días",
+    "sub": "El checklist.",
+    "slides": [
+      ["Resistente", "Al menos 100 metros al agua y un cristal que aguante el uso. Así te olvidás de cuidarlo."],
+      ["Fácil de leer", "Agujas claras y buen contraste. Lo vas a mirar cientos de veces por día."],
+      ["Cómodo", "Un tamaño acorde a tu muñeca y una malla que no moleste. Si es cómodo, lo usás."]
+    ],
+    "caption": "Cuarzo o automático, lo importante es que lo quieras usar todos los días ⌚"
+  },
+  {
+    "n": 80,
+    "foto": "gym workout fitness",
+    "gancho": "¿Se puede ir al gimnasio con reloj?",
+    "sub": "Sí, pero con cuidado.",
+    "slides": [
+      ["Golpes", "Las pesas y las barras son el peor enemigo del cristal y la caja. Ojo con los movimientos cerca de la muñeca."],
+      ["Transpiración", "El sudor daña el cuero. Para entrenar, mejor malla de caucho, nylon o acero."],
+      ["La mejor opción", "Un reloj deportivo o digital, liviano y resistente. Y dejá el de vestir en casa."]
+    ],
+    "caption": "Tu reloj también entrena, pero elegí bien cuál 💪"
+  },
+  {
+    "n": 81,
+    "foto": "world map travel globe",
+    "gancho": "El reloj que te muestra la hora de todo el mundo",
+    "sub": "Se llama \"world time\".",
+    "slides": [
+      ["Cómo funciona", "Tiene un aro con los nombres de ciudades y otro con 24 horas. De un vistazo sabés qué hora es en cada lugar."],
+      ["Para quién", "Ideal para el que viaja o trabaja con gente de otros países."],
+      ["Diferencia con el GMT", "El GMT muestra un segundo huso horario; el world time los muestra todos al mismo tiempo."]
+    ],
+    "caption": "Una vuelta al mundo en tu muñeca 🌍"
+  },
+  {
+    "n": 82,
+    "foto": "watch specifications notebook desk",
+    "gancho": "Cómo leer la ficha técnica de un reloj",
+    "sub": "Lo que importa de verdad.",
+    "slides": [
+      ["Movimiento", "Te dice si es cuarzo, automático o solar, y qué calibre tiene. Es el corazón del reloj."],
+      ["Medidas", "Diámetro, grosor y ancho de malla. Definen cómo te va a quedar en la muñeca."],
+      ["Materiales", "Cristal, caja y resistencia al agua. Te dicen cuánto aguanta el uso diario."]
+    ],
+    "caption": "En cada reloj del catálogo tenés la ficha completa. Si tenés dudas, escribinos 📋"
+  },
+  {
+    "n": 83,
+    "foto": "numbered limited edition watch",
+    "gancho": "Ediciones limitadas: ¿valen la pena?",
+    "sub": "Lo que hay que mirar.",
+    "slides": [
+      ["Qué son", "Relojes fabricados en cantidad fija, muchas veces numerados en la tapa trasera."],
+      ["A favor", "Son más exclusivos y, si la edición es buscada, pueden mantener mejor su valor."],
+      ["En contra", "Suelen ser más caros. Comprá porque te gusta, no solo porque es limitado."]
+    ],
+    "caption": "¿Tendrías un reloj numerado? 🔢"
+  },
+  {
+    "n": 84,
+    "foto": "watchmaker workbench tools",
+    "gancho": "¿Por qué un automático suele costar más?",
+    "sub": "Y por qué eso no lo hace mejor.",
+    "slides": [
+      ["Más piezas", "Un automático tiene más de cien piezas chiquitas que se ajustan a mano o con mucha precisión."],
+      ["Más trabajo", "Fabricarlo y regularlo lleva más tiempo. Eso se paga."],
+      ["¿Entonces?", "El cuarzo es más preciso y práctico; el automático tiene el encanto mecánico. Los dos son igual de válidos."]
+    ],
+    "caption": "No hay uno mejor: hay uno para cada persona ⚙️🔋"
+  },
+  {
+    "n": 85,
+    "foto": "vintage pocket watch",
+    "gancho": "Del bolsillo a la muñeca: cómo nació el reloj pulsera",
+    "sub": "Una historia de más de 100 años.",
+    "slides": [
+      ["Era de bolsillo", "Durante siglos los hombres usaron reloj de bolsillo. El de muñeca se veía como cosa de mujeres."],
+      ["El cambio", "En la Primera Guerra Mundial los soldados necesitaban ver la hora sin usar las manos."],
+      ["El resultado", "Después de la guerra el reloj pulsera se volvió de todos, y el de bolsillo quedó como pieza de colección."]
+    ],
+    "caption": "Cada vez que mirás la muñeca, hay más de un siglo de historia ahí 🕰️"
+  },
+  {
+    "n": 86,
+    "foto": "moon surface space",
+    "gancho": "El reloj que llegó a la Luna",
+    "sub": "Por qué en el espacio usan cronógrafos mecánicos.",
+    "slides": [
+      ["La prueba", "En los años 60 la NASA probó relojes con calor, frío, golpes y vacío. Pocos pasaron."],
+      ["El elegido", "Un cronógrafo de cuerda manual fue el que viajó en las misiones Apolo."],
+      ["Por qué mecánico", "No dependía de pilas ni de electrónica, y servía de respaldo si fallaban los sistemas."]
+    ],
+    "caption": "La relojería también hizo historia fuera de la Tierra 🚀"
+  },
+  {
+    "n": 87,
+    "foto": "wristwatch left hand",
+    "gancho": "¿En qué muñeca va el reloj?",
+    "sub": "Hay una razón.",
+    "slides": [
+      ["La tradición", "Se usa en la mano menos hábil: los diestros, en la izquierda."],
+      ["Por qué", "Así el reloj sufre menos golpes y podés usar la mano buena mientras lo mirás."],
+      ["La regla real", "No hay regla obligatoria. Usalo donde te resulte más cómodo."]
+    ],
+    "caption": "¿En qué muñeca lo usás vos? 👇"
+  },
+  {
+    "n": 88,
+    "foto": "steel watch bracelet clasp",
+    "gancho": "Hebilla, desplegable o mariposa",
+    "sub": "Los cierres de un reloj.",
+    "slides": [
+      ["Hebilla", "La de siempre, como un cinturón. Se usa en mallas de cuero y caucho."],
+      ["Desplegable", "Se abre en dos partes y queda escondido. Es el más común en las mallas de acero."],
+      ["Mariposa", "Se abre hacia los dos lados y queda casi invisible. Muy elegante."]
+    ],
+    "caption": "El cierre también es comodidad. ¿Cuál preferís? 🔒"
+  },
+  {
+    "n": 89,
+    "foto": "summer sun heat beach",
+    "gancho": "Calor y frío: cómo afectan a tu reloj",
+    "sub": "Más de lo que creés.",
+    "slides": [
+      ["Cambios bruscos", "Pasar del sol a una pileta fría puede hacer que entre humedad o se empañe el cristal."],
+      ["Calor extremo", "Dejar el reloj en el auto al sol daña la pila, los aceites y los burletes."],
+      ["El consejo", "Evitá los extremos y no lo dejes en lugares muy calientes. Tu reloj te lo va a agradecer."]
+    ],
+    "caption": "Verano: cuidá tu reloj como te cuidás vos ☀️"
+  },
+  {
+    "n": 90,
+    "foto": "watch repair technician",
+    "gancho": "Señales de que tu reloj necesita service",
+    "sub": "Antes de que sea tarde.",
+    "slides": [
+      ["Atrasa o adelanta mucho", "Si un automático pierde varios minutos por día, algo no anda bien."],
+      ["Se para o la carga dura poco", "En un automático puede ser falta de service; en un cuarzo, la pila."],
+      ["Humedad o ruidos", "Cristal empañado, ruidos raros o una corona dura: llevalo a revisar ya."]
+    ],
+    "caption": "Un service a tiempo es la diferencia entre un arreglo chico y uno grande 🔧"
+  }
+]
