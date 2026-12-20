@@ -121,3 +121,4 @@
 2026-12-18T22:03:19.477Z ✅ Publicado (vía Buffer): Reloj del día: Citizen Odyn BM7637-81H
 2026-12-19T15:03:18.279Z ✅ Publicado (vía Buffer): Educativo #62: Cuerda manual: el reloj que te pide un ritual
 2026-12-19T22:03:25.780Z ✅ Publicado (vía Buffer): Reloj del día: Casio TANK MTP B190D-1B V
+2026-12-20T15:03:18.550Z ✅ Publicado (vía Buffer): Educativo #63: ¿Qué significa "Swiss Made" en la esfera?
