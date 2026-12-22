@@ -1,13 +1,5 @@
 {
-  "fecha": "2026-12-21",
-  "educativo": {
-    "previa": 1797861789,
-    "resultado": "publicado-buffer",
-    "listo": true
-  },
-  "reloj": {
-    "previa": 1797887025,
-    "resultado": "publicado-buffer",
-    "listo": true
-  }
+  "fecha": "2026-12-22",
+  "educativo": {},
+  "reloj": {}
 }
