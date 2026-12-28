@@ -1,5 +1,7 @@
 {
   "fecha": "2026-12-28",
-  "educativo": {},
+  "educativo": {
+    "previa": 1798466604
+  },
   "reloj": {}
 }
