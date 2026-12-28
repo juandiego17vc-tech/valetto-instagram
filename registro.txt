@@ -137,3 +137,4 @@
 2026-12-26T22:03:22.826Z ✅ Publicado (vía Buffer): Reloj del día: Orient Bambino RA-AP0104S
 2026-12-27T15:03:17.999Z ✅ Publicado (vía Buffer): Educativo #70: El bisel: mucho más que un aro
 2026-12-27T22:03:17.671Z ✅ Publicado (vía Buffer): Reloj del día: Victorinox Swiss Army Infantry 241585
+2026-12-28T15:03:47.722Z ✅ Publicado (vía Buffer): Educativo #71: Cómo cambiar la malla de tu reloj
