@@ -147,3 +147,4 @@
 2026-12-31T22:03:12.023Z ✅ Publicado (vía Buffer): Reloj del día: Citizen Promaster Diver 200m Negro Caucho BN0150-10E
 2027-01-01T15:03:13.547Z ✅ Publicado (vía Buffer): Educativo #75: Se te empañó el reloj por dentro: qué hacer
 2027-01-01T22:03:19.077Z ✅ Publicado (vía Buffer): Reloj del día: Citizen Eco-Drive Sport AW1760-81E
+2027-01-02T15:03:25.767Z ✅ Publicado (vía Buffer): Educativo #76: ¿Qué es el PVD de los relojes negros?
